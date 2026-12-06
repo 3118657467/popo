@@ -1,0 +1,12 @@
+node_modules/
+config.json
+data/library.json
+data/covers/
+data/stats.json
+!data/.gitkeep
+public/assets/music/*.wav
+.DS_Store
+*.log
+*.log.err
+.env
+_add.json

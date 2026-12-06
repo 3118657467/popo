@@ -1,0 +1,10 @@
+{
+  "libraryFile": "data/library.json",
+  "edgePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "extensionPath": "C:\\Users\\YOU\\AppData\\Local\\Microsoft\\Edge\\User Data\\Default\\Extensions\\olaohimdpfifjlhlinbpcomealcebinf\\2.27.0_0",
+  "extensionId": "olaohimdpfifjlhlinbpcomealcebinf",
+  "profileDir": null,
+  "attachPort": null,
+  "debugPort": 9351,
+  "headless": true
+}
