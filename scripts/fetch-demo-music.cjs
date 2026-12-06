@@ -40,9 +40,11 @@ function download(url, dest) {
 }
 
 (async () => {
-  // 清掉旧的 wav，避免混用
+  // 只清演示曲（song-N.mp3 与 *.wav），**不要动 local/ 子目录里的真歌**
   for (const f of fs.readdirSync(dir)) {
-    if (/\.(wav|mp3)$/i.test(f)) fs.unlinkSync(path.join(dir, f));
+    const full = path.join(dir, f);
+    if (!fs.statSync(full).isFile()) continue;
+    if (/^song-\d+\.mp3$/i.test(f) || /\.wav$/i.test(f)) fs.unlinkSync(full);
   }
   for (const t of tracks) {
     const dest = path.join(dir, t.file);

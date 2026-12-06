@@ -106,9 +106,9 @@ function setModeUi() {
     if (cardSpan) cardSpan.textContent = `网易云直链 · 曲库 ${libraryKeys.size} 首`;
     if (sub) sub.textContent = "搜索网易云、点播即代理转发 —— 不落盘，直链 15 分钟缓存。";
   } else {
-    if (cardTitle) cardTitle.textContent = "静态演示曲库";
-    if (cardSpan) cardSpan.textContent = "GitHub Pages · 免费演示曲";
-    if (sub) sub.textContent = "当前播放 SoundHelix 免费演示曲。网易云代理请本地 npm start。";
+    if (cardTitle) cardTitle.textContent = "静态曲库";
+    if (cardSpan) cardSpan.textContent = `GitHub Pages · ${(songs?.length || 0)} 首真实音频`;
+    if (sub) sub.textContent = "已内置真实曲库（320kbps mp3，可直接播放）。要搜全网请本地 npm start 开代理。";
   }
 }
 
