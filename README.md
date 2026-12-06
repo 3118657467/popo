@@ -31,11 +31,16 @@ npm start
 
 ## GitHub Pages（静态演示）
 
-仓库推送到 GitHub 后：
+推送 `main` 后，Actions 会生成演示音频并发布到 **`gh-pages` 分支**。
 
-1. Settings → Pages → Source 选 **GitHub Actions**
-2. 推送 `main` 会自动部署 `public/`
-3. 地址形如：`https://<你的用户名>.github.io/popo/`
+请在网页上确认一次（只需设置一次）：
+
+1. 打开 https://github.com/3118657467/popo/settings/pages  
+2. **Build and deployment → Source** 选 **Deploy from a branch**  
+3. **Branch** 选 **`gh-pages`** / **`/` (root)** → Save  
+4. 等 1–2 分钟打开：https://3118657467.github.io/popo/
+
+若 Actions 失败，到 https://github.com/3118657467/popo/actions 点最新一次 **Re-run**。
 
 本地预览静态站：
 
