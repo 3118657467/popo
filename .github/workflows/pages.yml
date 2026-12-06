@@ -18,10 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Setup demo audio
-        run: node scripts/gen-demo-music.cjs
+      - name: Fetch free demo MP3s (SoundHelix)
+        run: node scripts/fetch-demo-music.cjs
 
-      # 用 gh-pages 分支部署，避免「未先开启 Actions Pages」导致 deploy-pages 失败
       - name: Deploy to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:

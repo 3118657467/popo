@@ -4,7 +4,7 @@
 
 | 模式 | 场景 | 能力 |
 |------|------|------|
-| **demo（静态）** | GitHub Pages | 自建无版权短曲，可点播 |
+| **demo（静态）** | GitHub Pages | SoundHelix 免费演示曲（完整器乐 MP3） |
 | **online（代理）** | 本地 `npm start` | 网易云搜索 + 直链代理，音频零落盘 |
 
 > GitHub Pages **不能**跑 Node / Edge / Listen1。公开站只部署静态演示。  

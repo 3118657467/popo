@@ -5,6 +5,7 @@ data/covers/
 data/stats.json
 !data/.gitkeep
 public/assets/music/*.wav
+public/assets/music/*.mp3
 .DS_Store
 *.log
 *.log.err

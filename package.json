@@ -5,7 +5,7 @@
   "description": "POPO 气泡音乐 - 静态演示 + Listen1 在线代理双模式",
   "type": "module",
   "scripts": {
-    "demo:audio": "node scripts/gen-demo-music.cjs",
+    "demo:audio": "node scripts/fetch-demo-music.cjs",
     "dev": "node --watch server/index.js",
     "start": "node server/index.js"
   },

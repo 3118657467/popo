@@ -107,8 +107,8 @@ function setModeUi() {
     if (sub) sub.textContent = "搜索网易云、点播即代理转发 —— 不落盘，直链 15 分钟缓存。";
   } else {
     if (cardTitle) cardTitle.textContent = "静态演示曲库";
-    if (cardSpan) cardSpan.textContent = "GitHub Pages · 无版权短曲";
-    if (sub) sub.textContent = "当前是静态演示。完整网易云代理请在本地 npm start。";
+    if (cardSpan) cardSpan.textContent = "GitHub Pages · 免费演示曲";
+    if (sub) sub.textContent = "当前播放 SoundHelix 免费演示曲。网易云代理请本地 npm start。";
   }
 }
 
@@ -565,7 +565,7 @@ async function boot() {
     }
   } else {
     bootDemoList();
-    showToast("静态演示模式（适合 GitHub Pages）");
+    showToast("静态演示：免费器乐曲，点 ▶ 即可");
   }
 }
 
